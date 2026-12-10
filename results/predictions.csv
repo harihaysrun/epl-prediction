@@ -179,3 +179,83 @@ matchweek,team,result,opponent,prediction
 10,Coventry City,L,Everton,W
 10,Fulham,D,Newcastle,W
 10,Sunderland,W,Chelsea,L
+11,Man City,D,Fulham,W
+11,Arsenal,D,Newcastle,W
+11,Brighton,L,Hull City,W
+11,Chelsea,L,Leeds,W
+11,Liverpool,W,Man U,W
+11,Brentford,W,Everton,W
+11,Leeds,W,Chelsea,L
+11,Everton,L,Brentford,W
+11,Ipswich Town,L,Tottenham Hotspur,L
+11,Hull City,W,Brighton,L
+11,Newcastle,D,Arsenal,W
+11,Aston Villa,D,Sunderland,W
+11,Man U,L,Liverpool,W
+11,Crystal Palace,L,Coventry City,W
+11,Bournemouth,W,Nottingham Forest,W
+11,Nottingham Forest,L,Bournemouth,L
+11,Tottenham Hotspur,W,Ipswich Town,W
+11,Coventry City,W,Crystal Palace,W
+11,Fulham,D,Man City,L
+11,Sunderland,D,Aston Villa,L
+12,Man City,D,Arsenal,W
+12,Arsenal,D,Man City,W
+12,Brighton,L,Newcastle,W
+12,Chelsea,L,Nottingham Forest,W
+12,Liverpool,D,Everton,W
+12,Brentford,W,Man U,W
+12,Leeds,W,Coventry City,W
+12,Everton,D,Liverpool,L
+12,Ipswich Town,D,Aston Villa,L
+12,Hull City,W,Crystal Palace,W
+12,Newcastle,W,Brighton,W
+12,Aston Villa,D,Ipswich Town,W
+12,Man U,L,Brentford,W
+12,Crystal Palace,L,Hull City,W
+12,Bournemouth,W,Fulham,W
+12,Nottingham Forest,W,Chelsea,W
+12,Tottenham Hotspur,W,Sunderland,W
+12,Coventry City,L,Leeds,W
+12,Fulham,L,Bournemouth,L
+12,Sunderland,L,Tottenham Hotspur,W
+13,Man City,W,Leeds,W
+13,Arsenal,D,Brentford,W
+13,Brighton,D,Bournemouth,W
+13,Chelsea,W,Crystal Palace,W
+13,Liverpool,W,Sunderland,W
+13,Brentford,D,Arsenal,W
+13,Leeds,L,Man City,W
+13,Everton,L,Aston Villa,L
+13,Ipswich Town,L,Coventry City,L
+13,Hull City,D,Nottingham Forest,W
+13,Newcastle,W,Man U,W
+13,Aston Villa,W,Everton,W
+13,Man U,L,Newcastle,W
+13,Crystal Palace,L,Chelsea,L
+13,Bournemouth,D,Brighton,W
+13,Nottingham Forest,D,Hull City,W
+13,Tottenham Hotspur,D,Fulham,W
+13,Coventry City,W,Ipswich Town,W
+13,Fulham,D,Tottenham Hotspur,L
+13,Sunderland,L,Liverpool,L
+14,Man City,D,Brentford,W
+14,Arsenal,D,Tottenham Hotspur,W
+14,Brighton,D,Nottingham Forest,W
+14,Chelsea,W,Liverpool,L
+14,Liverpool,L,Chelsea,W
+14,Brentford,D,Man City,W
+14,Leeds,W,Ipswich Town,W
+14,Everton,D,Fulham,W
+14,Ipswich Town,L,Leeds,L
+14,Hull City,W,Bournemouth,L
+14,Newcastle,L,Sunderland,W
+14,Aston Villa,D,Crystal Palace,W
+14,Man U,W,Coventry City,W
+14,Crystal Palace,D,Aston Villa,L
+14,Bournemouth,L,Hull City,W
+14,Nottingham Forest,D,Brighton,W
+14,Tottenham Hotspur,D,Arsenal,L
+14,Coventry City,L,Man U,L
+14,Fulham,D,Everton,W
+14,Sunderland,W,Newcastle,L

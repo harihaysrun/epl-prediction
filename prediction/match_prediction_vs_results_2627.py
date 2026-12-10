@@ -1,14 +1,13 @@
 import pandas as pd
 import sqlite3
-from match_predictor_catboost_2627 import train_model
-from match_predictor_catboost_2627 import predict_match
+from match_predictor_catboost_2627 import train_model, predict_match
 
 pd.set_option('display.max_columns', None)
 pd.set_option('display.expand_frame_repr', False)
 
 conn = sqlite3.connect("../epl_predictions.db")
 df_prediction = pd.read_sql_query("SELECT * FROM predictions", conn)
-current_matchweek = 10
+current_matchweek = 14
 
 matches = list(zip(df_prediction["team"], df_prediction["opponent"]))
 
